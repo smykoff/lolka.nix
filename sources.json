@@ -1,7 +1,7 @@
 {
-  "version": "2.0.39",
+  "version": "2.0.40",
   "x86_64-linux": {
-    "url": "https://cdn.lolka.app/desktop/linux/2.0.39/lolka-x_2.0.39_amd64.deb",
-    "hash": "sha512-aeaXn0AgQAa9yjSNhjdleJ2YGd7wGo5CPFAx1MV6QSMHjHZ8s6HLAqqJPOEO1C35kA6PwEd95u3Wzcm+hVWd/Q=="
+    "url": "https://cdn.lolka.app/desktop/linux/2.0.40/lolka-x_2.0.40_amd64.deb",
+    "hash": "sha512-2Ezb6feitacQh+BANhnQb2MJ2Tz3W3JNRp+RG1YkOnJgbIpYSbh18hEyhRIT8fJOd2DSIeMygI/0dpmPa7TwzA=="
   }
 }
